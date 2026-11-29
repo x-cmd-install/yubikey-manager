@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,230 · **Forks**: 162 · **Open issues**: 374 · **Contributors**: 61
+- **Stars**: 1,231 · **Forks**: 162 · **Open issues**: 374 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 2 | 4 | 1 | 1 | 42 |
-| last60d | 2026-09-29 | 1 | 2 | 4 | 1 | 3 | 128 |
-| 90d | 2026-08-30 | 1 | 2 | 4 | 1 | 5 | 138 |
-| last180d | 2026-06-01 | 2 | 3 | 5 | 1 | 9 | 328 |
-| 360d | 2025-12-03 | 4 | 6 | 7 | 5 | 14 | 797 |
-| last720d | 2024-12-08 | 10 | 13 | 7 | 39 | 23 | 975 |
+| 30d | 2026-10-30 | 1 | 2 | 4 | 1 | 1 | 41 |
+| last60d | 2026-09-30 | 1 | 2 | 4 | 1 | 3 | 112 |
+| 90d | 2026-08-31 | 1 | 2 | 4 | 1 | 5 | 133 |
+| last180d | 2026-06-02 | 2 | 3 | 4 | 1 | 9 | 294 |
+| 360d | 2025-12-04 | 4 | 6 | 7 | 5 | 14 | 793 |
+| last720d | 2024-12-09 | 10 | 13 | 7 | 39 | 23 | 975 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for yubikey-manager lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:37:22Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:09:50Z._
