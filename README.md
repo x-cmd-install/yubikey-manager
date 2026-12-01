@@ -26,11 +26,11 @@ Total: **86,010** lines of code across **258** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.1 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Code-Review** (0/10) — Found 0/4 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,231 · **Forks**: 162 · **Open issues**: 374 · **Contributors**: 61
+- **Stars**: 1,231 · **Forks**: 163 · **Open issues**: 374 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 4 | 1 | 1 | 41 |
-| last60d | 2026-10-01 | 1 | 2 | 4 | 1 | 3 | 112 |
-| 90d | 2026-09-01 | 1 | 2 | 4 | 1 | 5 | 133 |
-| last180d | 2026-06-03 | 2 | 3 | 4 | 1 | 9 | 294 |
-| 360d | 2025-12-05 | 4 | 6 | 7 | 5 | 14 | 793 |
-| last720d | 2024-12-10 | 10 | 13 | 7 | 39 | 23 | 975 |
+| 30d | 2026-11-01 | 1 | 2 | 4 | 1 | 1 | 41 |
+| last60d | 2026-10-02 | 1 | 2 | 4 | 1 | 3 | 112 |
+| 90d | 2026-09-02 | 1 | 2 | 4 | 1 | 5 | 133 |
+| last180d | 2026-06-04 | 2 | 3 | 4 | 1 | 9 | 294 |
+| 360d | 2025-12-06 | 4 | 6 | 7 | 5 | 14 | 793 |
+| last720d | 2024-12-11 | 10 | 13 | 7 | 39 | 23 | 975 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for yubikey-manager lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:34:20Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:22:40Z._

@@ -26,11 +26,11 @@ x install yubikey-manager
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.1 / 10**
+总评分: **6.9 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Code-Review** (0/10) — Found 0/4 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ x install yubikey-manager
 
 ## 流行度
 
-- **Star**: 1,231 · **Fork**: 162 · **开放 issue**: 374 · **贡献者**: 61
+- **Star**: 1,231 · **Fork**: 163 · **开放 issue**: 374 · **贡献者**: 61
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install yubikey-manager
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 2 | 4 | 1 | 1 | 41 |
-| last60d | 2026-10-01 | 1 | 2 | 4 | 1 | 3 | 112 |
-| 90d | 2026-09-01 | 1 | 2 | 4 | 1 | 5 | 133 |
-| last180d | 2026-06-03 | 2 | 3 | 4 | 1 | 9 | 294 |
-| 360d | 2025-12-05 | 4 | 6 | 7 | 5 | 14 | 793 |
-| last720d | 2024-12-10 | 10 | 13 | 7 | 39 | 23 | 975 |
+| 30d | 2026-11-01 | 1 | 2 | 4 | 1 | 1 | 41 |
+| last60d | 2026-10-02 | 1 | 2 | 4 | 1 | 3 | 112 |
+| 90d | 2026-09-02 | 1 | 2 | 4 | 1 | 5 | 133 |
+| last180d | 2026-06-04 | 2 | 3 | 4 | 1 | 9 | 294 |
+| 360d | 2025-12-06 | 4 | 6 | 7 | 5 | 14 | 793 |
+| last720d | 2024-12-11 | 10 | 13 | 7 | 39 | 23 | 975 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ yubikey-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:34:22Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:22:41Z._
