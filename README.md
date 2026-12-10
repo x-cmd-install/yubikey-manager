@@ -14,14 +14,14 @@ x install yubikey-manager
 
 ## Code insight
 
-Total: **86,010** lines of code across **258** files in the top 5 languages.
+Total: **87,335** lines of code across **259** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 71,480 | 3,052 | 7,822 | 160 |
+| Rust | 72,804 | 3,134 | 8,030 | 161 |
 | Python | 12,083 | 819 | 2,491 | 71 |
-| AsciiDoc | 1,075 | 0 | 408 | 8 |
-| Toml | 598 | 14 | 91 | 12 |
+| AsciiDoc | 1,081 | 0 | 408 | 8 |
+| Toml | 593 | 11 | 91 | 12 |
 | PowerShell | 299 | 15 | 26 | 7 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `6.0.0-beta.1` (2026-06-30)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-12-09
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 1,242 · **Forks**: 167 · **Open issues**: 375 · **Contributors**: 61
+- **Stars**: 1,242 · **Forks**: 168 · **Open issues**: 375 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 267 · **Open PRs**: 17 · **Closed issues**: 324 · **Open issues**: 51 · **Commits**: 3790
+- **Releases**: 50 · **Merged PRs**: 267 · **Open PRs**: 10 · **Closed issues**: 324 · **Open issues**: 51 · **Commits**: 3823
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 2 | 10 | 1 | 2 | 37 |
-| last60d | 2026-10-10 | 2 | 2 | 10 | 1 | 2 | 112 |
-| 90d | 2026-09-10 | 2 | 2 | 10 | 1 | 6 | 131 |
-| last180d | 2026-06-12 | 3 | 3 | 10 | 1 | 10 | 258 |
-| 360d | 2025-12-14 | 5 | 5 | 13 | 5 | 15 | 790 |
-| last720d | 2024-12-19 | 11 | 13 | 13 | 38 | 24 | 975 |
+| 30d | 2026-11-10 | 1 | 2 | 3 | 1 | 2 | 69 |
+| last60d | 2026-10-11 | 2 | 2 | 3 | 1 | 2 | 144 |
+| 90d | 2026-09-11 | 2 | 2 | 3 | 1 | 6 | 163 |
+| last180d | 2026-06-13 | 3 | 3 | 3 | 1 | 10 | 290 |
+| 360d | 2025-12-15 | 5 | 5 | 6 | 5 | 15 | 822 |
+| last720d | 2024-12-20 | 11 | 13 | 6 | 37 | 24 | 1008 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for yubikey-manager lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:24:16Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:44:29Z._
