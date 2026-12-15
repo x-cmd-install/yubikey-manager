@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 2 | 3 | 1 | 2 | 38 |
-| last60d | 2026-10-15 | 2 | 2 | 3 | 1 | 2 | 134 |
-| 90d | 2026-09-15 | 2 | 2 | 3 | 1 | 5 | 163 |
-| last180d | 2026-06-17 | 3 | 3 | 3 | 1 | 10 | 257 |
-| 360d | 2025-12-19 | 5 | 5 | 6 | 5 | 15 | 822 |
-| last720d | 2024-12-24 | 11 | 13 | 6 | 37 | 24 | 1008 |
+| 30d | 2026-11-15 | 1 | 2 | 3 | 1 | 1 | 38 |
+| last60d | 2026-10-16 | 2 | 2 | 3 | 1 | 2 | 134 |
+| 90d | 2026-09-16 | 2 | 2 | 3 | 1 | 5 | 163 |
+| last180d | 2026-06-18 | 3 | 3 | 3 | 1 | 10 | 257 |
+| 360d | 2025-12-20 | 5 | 5 | 6 | 5 | 15 | 822 |
+| last720d | 2024-12-25 | 11 | 13 | 6 | 37 | 24 | 1008 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for yubikey-manager lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:20:06Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:06:22Z._
