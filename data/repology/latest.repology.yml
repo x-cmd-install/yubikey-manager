@@ -1,47 +1,52 @@
-- repo: slackbuilds
-  srcname: misc/yubikey-manager
-  visiblename: misc/yubikey-manager
-  version: 5.7.2
-  origversion: null
-  status: outdated
-  maintainers:
-    - fsleg@t-rg.ws
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.9.2
+  origversion: 1:5.9.2-1
+  status: newest
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.9.2
+  origversion: 1:5.9.2-1
+  status: newest
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.9.2
+  origversion: 1:5.9.2-1
+  status: newest
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: yubikey-manager
   binnames:
     - yubikey-manager
     - python3-ykman
     - python3-yubikey-manager
   visiblename: yubikey-manager
-  version: 4.0.0~a1
-  origversion: 4.0.0~a1-4
+  version: 4.0.9
+  origversion: 4.0.9-1
   status: outdated
   maintainers:
     - pkg-auth-maintainers@lists.alioth.debian.org
     - afif@debian.org
     - nicoo@debian.org
     - taowa@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: yubikey-manager
-  binnames:
-    - yubikey-manager
-    - python3-ykman
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - afif@debian.org
-    - nicoo@debian.org
-    - taowa@debian.org
-    - winnie@debian.org
   categories:
     - misc
 - repo: raspbian_stable
@@ -80,21 +85,6 @@
     - winnie@debian.org
   categories:
     - misc
-- repo: gnuguix
-  srcname: python-yubikey-manager
-  binname: python-yubikey-manager
-  visiblename: python-yubikey-manager
-  version: 5.9.2
-  origversion: null
-  status: newest
-  summary: Command line tool and library for configuring a YubiKey
-- repo: homebrew
-  srcname: ykman
-  visiblename: ykman
-  version: 5.9.2
-  origversion: null
-  status: newest
-  summary: Tool for managing your YubiKey configuration
 - repo: aerynos
   srcname: yubikey-manager
   visiblename: yubikey-manager
@@ -117,6 +107,17 @@
     - oss@cogitri.dev
   licenses:
     - BSD-2-Clause
+- repo: arch
+  subrepo: extra
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.9.2
+  origversion: 1:5.9.2-1
+  status: newest
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_3_18
   subrepo: community
   srcname: yubikey-manager
@@ -169,13 +170,6 @@
     - oss@cogitri.dev
   licenses:
     - BSD-2-Clause
-- repo: homebrew
-  srcname: ykman
-  visiblename: ykman
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Tool for managing your YubiKey configuration
 - repo: alpine_3_19
   subrepo: community
   srcname: yubikey-manager
@@ -267,14 +261,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: pypi
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 6.0.0b0
-  origversion: null
-  status: legacy
-  summary: Library and CLI for managing your YubiKey configuration.
 - repo: alpine_3_21
   subrepo: community
   srcname: yubikey-manager
@@ -288,24 +274,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: debian_12
-  subrepo: bookworm/main
-  srcname: yubikey-manager
-  binnames:
-    - yubikey-manager
-    - python3-ykman
-    - python3-yubikey-manager
-  visiblename: yubikey-manager
-  version: 4.0.9
-  origversion: 4.0.9-1
-  status: outdated
-  maintainers:
-    - pkg-auth-maintainers@lists.alioth.debian.org
-    - afif@debian.org
-    - nicoo@debian.org
-    - taowa@debian.org
-  categories:
-    - misc
 - repo: alpine_3_21
   subrepo: community
   srcname: yubikey-manager
@@ -326,71 +294,6 @@
   visiblename: yubikey-manager-zsh-completion
   version: 5.5.1
   origversion: 5.5.1-r0
-  status: outdated
-  summary: Zsh completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.6.1
-  origversion: 5.6.1-r0
-  status: outdated
-  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-bash-completion
-  visiblename: yubikey-manager-bash-completion
-  version: 5.6.1
-  origversion: 5.6.1-r0
-  status: outdated
-  summary: Bash completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-fish-completion
-  visiblename: yubikey-manager-fish-completion
-  version: 5.6.1
-  origversion: 5.6.1-r0
-  status: outdated
-  summary: Fish completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-pyc
-  visiblename: yubikey-manager-pyc
-  version: 5.6.1
-  origversion: 5.6.1-r0
-  status: outdated
-  summary: Precompiled Python bytecode for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_22
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-zsh-completion
-  visiblename: yubikey-manager-zsh-completion
-  version: 5.6.1
-  origversion: 5.6.1-r0
   status: outdated
   summary: Zsh completions for yubikey-manager
   maintainers:
@@ -410,8 +313,8 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: debian_13
-  subrepo: trixie/main
+- repo: deepin_25
+  subrepo: community
   srcname: yubikey-manager
   binnames:
     - yubikey-manager
@@ -427,7 +330,72 @@
     - taowa@debian.org
     - winnie@debian.org
   categories:
-    - misc
+    - utils
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.6.1
+  origversion: 5.6.1-r0
+  status: outdated
+  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-bash-completion
+  visiblename: yubikey-manager-bash-completion
+  version: 5.6.1
+  origversion: 5.6.1-r0
+  status: outdated
+  summary: Bash completions for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-fish-completion
+  visiblename: yubikey-manager-fish-completion
+  version: 5.6.1
+  origversion: 5.6.1-r0
+  status: outdated
+  summary: Fish completions for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-pyc
+  visiblename: yubikey-manager-pyc
+  version: 5.6.1
+  origversion: 5.6.1-r0
+  status: outdated
+  summary: Precompiled Python bytecode for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_22
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-zsh-completion
+  visiblename: yubikey-manager-zsh-completion
+  version: 5.6.1
+  origversion: 5.6.1-r0
+  status: outdated
+  summary: Zsh completions for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
 - repo: alpine_3_23
   subrepo: community
   srcname: yubikey-manager
@@ -467,6 +435,24 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: yubikey-manager
+  binnames:
+    - yubikey-manager
+    - python3-ykman
+    - python3-yubikey-manager
+  visiblename: yubikey-manager
+  version: 4.0.0~a1
+  origversion: 4.0.0~a1-4
+  status: outdated
+  maintainers:
+    - pkg-auth-maintainers@lists.alioth.debian.org
+    - afif@debian.org
+    - nicoo@debian.org
+    - taowa@debian.org
+  categories:
+    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: yubikey-manager
@@ -509,6 +495,19 @@
 - repo: alpine_3_24
   subrepo: community
   srcname: yubikey-manager
+  binname: py3-ykman
+  visiblename: py3-ykman
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yubikey-manager
   binname: yubikey-manager
   visiblename: yubikey-manager
   version: 5.8.0
@@ -532,8 +531,34 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: debian_14
-  subrepo: forky/main
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-fish-completion
+  visiblename: yubikey-manager-fish-completion
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Fish completions for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_24
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-pyc
+  visiblename: yubikey-manager-pyc
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Precompiled Python bytecode for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: yubikey-manager
   binnames:
     - yubikey-manager
@@ -553,32 +578,6 @@
 - repo: alpine_3_24
   subrepo: community
   srcname: yubikey-manager
-  binname: yubikey-manager-fish-completion
-  visiblename: yubikey-manager-fish-completion
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Fish completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-pyc
-  visiblename: yubikey-manager-pyc
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Precompiled Python bytecode for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yubikey-manager
   binname: yubikey-manager-udev
   visiblename: yubikey-manager-udev
   version: 5.8.0
@@ -598,19 +597,6 @@
   origversion: 5.8.0-r3
   status: outdated
   summary: Zsh completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_24
-  subrepo: community
-  srcname: yubikey-manager
-  binname: py3-ykman
-  visiblename: py3-ykman
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -654,63 +640,56 @@
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: alpine_3_25
+  subrepo: community
   srcname: yubikey-manager
-  binnames:
-    - yubikey-manager
-    - python3-ykman
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 5.9.2-1
-  status: newest
+  binname: yubikey-manager-fish-completion
+  visiblename: yubikey-manager-fish-completion
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Fish completions for yubikey-manager
   maintainers:
-    - team+pkg-security@tracker.debian.org
-    - afif@debian.org
-    - nicoo@debian.org
-    - taowa@debian.org
-    - winnie@debian.org
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-pyc
+  visiblename: yubikey-manager-pyc
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Precompiled Python bytecode for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: yubikey-manager
+  binname: yubikey-manager-udev
+  visiblename: yubikey-manager-udev
+  version: 5.8.0
+  origversion: 5.8.0-r3
+  status: outdated
+  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces (udev support)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: epel_7
+  srcname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 2.1.0
+  origversion: 2.1.0-3.el7
+  status: outdated
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD
   categories:
-    - misc
-- repo: alpine_3_25
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-fish-completion
-  visiblename: yubikey-manager-fish-completion
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Fish completions for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-pyc
-  visiblename: yubikey-manager-pyc
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Precompiled Python bytecode for yubikey-manager
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: alpine_3_25
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager-udev
-  visiblename: yubikey-manager-udev
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces (udev support)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
+    - Unspecified
 - repo: alpine_3_25
   subrepo: community
   srcname: yubikey-manager
@@ -727,44 +706,23 @@
 - repo: alpine_edge
   subrepo: community
   srcname: yubikey-manager
-  binname: py3-ykman
-  visiblename: py3-ykman
+  binname: yubikey-manager
+  visiblename: yubikey-manager
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
     - BSD-2-Clause
-- repo: alpine_edge
-  subrepo: community
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.8.0
-  origversion: 5.8.0-r3
-  status: outdated
-  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - BSD-2-Clause
-- repo: pypi
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 6.0.0b1
-  origversion: null
-  status: devel
-  summary: Library and CLI for managing your YubiKey configuration.
 - repo: alpine_edge
   subrepo: community
   srcname: yubikey-manager
   binname: yubikey-manager-bash-completion
   visiblename: yubikey-manager-bash-completion
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Bash completions for yubikey-manager
   maintainers:
@@ -777,7 +735,7 @@
   binname: yubikey-manager-fish-completion
   visiblename: yubikey-manager-fish-completion
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Fish completions for yubikey-manager
   maintainers:
@@ -790,7 +748,7 @@
   binname: yubikey-manager-pyc
   visiblename: yubikey-manager-pyc
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Precompiled Python bytecode for yubikey-manager
   maintainers:
@@ -803,7 +761,7 @@
   binname: yubikey-manager-udev
   visiblename: yubikey-manager-udev
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Python library and command line tool for configuring any YubiKey over all USB interfaces (udev support)
   maintainers:
@@ -816,9 +774,22 @@
   binname: yubikey-manager-zsh-completion
   visiblename: yubikey-manager-zsh-completion
   version: 5.8.0
-  origversion: 5.8.0-r3
+  origversion: 5.8.0-r4
   status: outdated
   summary: Zsh completions for yubikey-manager
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - BSD-2-Clause
+- repo: alpine_edge
+  subrepo: community
+  srcname: yubikey-manager
+  binname: py3-ykman
+  visiblename: py3-ykman
+  version: 5.8.0
+  origversion: 5.8.0-r4
+  status: outdated
+  summary: Python library and command line tool for configuring any YubiKey over all USB interfaces
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -865,17 +836,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - admin
-- repo: arch
-  subrepo: extra
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 1:5.9.2-1
-  status: newest
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
 - repo: arch_testing
   subrepo: extra-testing
   srcname: yubikey-manager
@@ -888,13 +848,6 @@
   licenses:
     - BSD-2-Clause
 - repo: chocolatey
-  binname: yubikey-manager
-  visiblename: Yubikey Manager (Install)
-  version: 1.2.6
-  origversion: null
-  status: legacy
-  summary: Cross-platform application for configuring any YubiKey over all USB transports.
-- repo: chocolatey
   binname: ykman
   visiblename: ykman (Install)
   version: 5.9.2
@@ -903,6 +856,13 @@
   summary: |-
     Python 3.10 (or later) library and command line tool for configuring a YubiKey.
           If you're looking for a graphical application, check out Yubico Authenticator.
+- repo: chocolatey
+  binname: yubikey-manager
+  visiblename: Yubikey Manager (Install)
+  version: 1.2.6
+  origversion: null
+  status: legacy
+  summary: Cross-platform application for configuring any YubiKey over all USB transports.
 - repo: debian_11
   subrepo: bullseye/main
   srcname: yubikey-manager
@@ -921,8 +881,26 @@
     - taowa@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
+- repo: debian_12
+  subrepo: bookworm/main
+  srcname: yubikey-manager
+  binnames:
+    - yubikey-manager
+    - python3-ykman
+    - python3-yubikey-manager
+  visiblename: yubikey-manager
+  version: 4.0.9
+  origversion: 4.0.9-1
+  status: outdated
+  maintainers:
+    - pkg-auth-maintainers@lists.alioth.debian.org
+    - afif@debian.org
+    - nicoo@debian.org
+    - taowa@debian.org
+  categories:
+    - misc
+- repo: debian_13
+  subrepo: trixie/main
   srcname: yubikey-manager
   binnames:
     - yubikey-manager
@@ -938,18 +916,43 @@
     - taowa@debian.org
     - winnie@debian.org
   categories:
-    - utils
-- repo: epel_7
+    - misc
+- repo: debian_14
+  subrepo: forky/main
   srcname: yubikey-manager
+  binnames:
+    - yubikey-manager
+    - python3-ykman
   visiblename: yubikey-manager
-  version: 2.1.0
-  origversion: 2.1.0-3.el7
-  status: outdated
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - afif@debian.org
+    - nicoo@debian.org
+    - taowa@debian.org
+    - winnie@debian.org
   categories:
-    - Unspecified
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: yubikey-manager
+  binnames:
+    - yubikey-manager
+    - python3-ykman
+  visiblename: yubikey-manager
+  version: 5.9.2
+  origversion: 5.9.2-1
+  status: newest
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - afif@debian.org
+    - nicoo@debian.org
+    - taowa@debian.org
+    - winnie@debian.org
+  categories:
+    - misc
 - repo: epel_8
   srcname: yubikey-manager
   visiblename: yubikey-manager
@@ -988,21 +991,6 @@
   categories:
     - app-crypt
 - repo: fedora_40
-  subrepo: updates
-  srcname: yubikey-manager
-  binnames:
-    - yubikey-manager
-    - python3-yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.5.0
-  origversion: 5.5.0-1.20240626git669944e.fc40
-  status: outdated
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: yubikey-manager
   binnames:
@@ -1012,6 +1000,21 @@
   version: 5.3.0
   origversion: 5.3.0-1.20240131git758d270.fc40
   status: legacy
+  summary: Python library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: yubikey-manager
+  binnames:
+    - yubikey-manager
+    - python3-yubikey-manager
+  visiblename: yubikey-manager
+  version: 5.5.0
+  origversion: 5.5.0-1.20240626git669944e.fc40
+  status: outdated
   summary: Python library and command line tool for configuring a YubiKey
   licenses:
     - BSD-2-Clause
@@ -1207,6 +1210,28 @@
     - BSD-2
   categories:
     - app-crypt
+- repo: gnuguix
+  srcname: python-yubikey-manager
+  binname: python-yubikey-manager
+  visiblename: python-yubikey-manager
+  version: 5.9.2
+  origversion: null
+  status: newest
+  summary: Command line tool and library for configuring a YubiKey
+- repo: homebrew
+  srcname: ykman
+  visiblename: ykman
+  version: 5.9.2
+  origversion: null
+  status: newest
+  summary: Tool for managing your YubiKey configuration
+- repo: homebrew
+  srcname: ykman
+  visiblename: ykman
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Tool for managing your YubiKey configuration
 - repo: kali_rolling
   subrepo: main
   srcname: yubikey-manager
@@ -1325,39 +1350,6 @@
     - BSD-like
   categories:
     - Security
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 1:5.9.2-1
-  status: newest
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 1:5.9.2-1
-  status: newest
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: yubikey-manager
-  binname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 5.9.2
-  origversion: 1:5.9.2-1
-  status: newest
-  summary: Python library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
 - repo: msys2_clang64
   srcname: mingw-w64-yubikey-manager
   binname: mingw-w64-clang-x86_64-yubikey-manager
@@ -1499,24 +1491,24 @@
   categories:
     - sysutils
 - repo: opensuse_leap_15_5
-  subrepo: updates/sle
-  srcname: yubikey-manager
-  visiblename: yubikey-manager
-  version: 4.0.9
-  origversion: 4.0.9-150400.9.3.1
-  status: outdated
-  summary: Python 3 library and command line tool for configuring a YubiKey
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - Productivity/Security
-- repo: opensuse_leap_15_5
   subrepo: main/oss
   srcname: yubikey-manager
   visiblename: yubikey-manager
   version: 2.1.0
   origversion: 2.1.0-1.10
   status: legacy
+  summary: Python 3 library and command line tool for configuring a YubiKey
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - Productivity/Security
+- repo: opensuse_leap_15_5
+  subrepo: updates/sle
+  srcname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 4.0.9
+  origversion: 4.0.9-150400.9.3.1
+  status: outdated
   summary: Python 3 library and command line tool for configuring a YubiKey
   licenses:
     - BSD-2-Clause
@@ -1660,24 +1652,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - security
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: yubikey-manager
-  binnames:
-    - yubikey-manager
-    - python3-ykman
-    - python3-yubikey-manager
-  visiblename: yubikey-manager
-  version: 4.0.9
-  origversion: 4.0.9-1
-  status: outdated
-  maintainers:
-    - pkg-auth-maintainers@lists.alioth.debian.org
-    - afif@debian.org
-    - nicoo@debian.org
-    - taowa@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_3
   srcname: security/ykman
   binname: ykman
@@ -1772,6 +1746,32 @@
   origversion: null
   status: legacy
   summary: Library and CLI for managing your YubiKey configuration.
+- repo: pypi
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 6.0.0b0
+  origversion: null
+  status: legacy
+  summary: Library and CLI for managing your YubiKey configuration.
+- repo: pypi
+  srcname: yubikey-manager
+  binname: yubikey-manager
+  visiblename: yubikey-manager
+  version: 6.0.0b1
+  origversion: null
+  status: devel
+  summary: Library and CLI for managing your YubiKey configuration.
+- repo: slackbuilds
+  srcname: misc/yubikey-manager
+  visiblename: misc/yubikey-manager
+  version: 5.7.2
+  origversion: null
+  status: outdated
+  maintainers:
+    - fsleg@t-rg.ws
+  categories:
+    - misc
 - repo: solus
   srcname: yubikey-manager
   binname: yubikey-manager
