@@ -52,18 +52,18 @@ x install yubikey-manager
 
 ## 累计统计
 
-- **发布数**: 50 · **已合并 PR**: 267 · **开放 PR**: 10 · **已关闭 issue**: 324 · **开放 issue**: 54 · **提交数**: 3823
+- **发布数**: 50 · **已合并 PR**: 267 · **开放 PR**: 18 · **已关闭 issue**: 324 · **开放 issue**: 54 · **提交数**: 3823
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 1 | 0 | 3 | 7 |
-| last60d | 2026-11-02 | 2 | 2 | 3 | 1 | 5 | 74 |
-| 90d | 2026-10-03 | 2 | 2 | 3 | 1 | 7 | 145 |
-| last180d | 2026-07-05 | 2 | 2 | 3 | 1 | 11 | 214 |
-| 360d | 2026-01-06 | 5 | 5 | 6 | 5 | 18 | 816 |
-| last720d | 2025-01-11 | 11 | 10 | 6 | 35 | 26 | 998 |
+| 30d | 2026-12-03 | 1 | 0 | 9 | 0 | 3 | 7 |
+| last60d | 2026-11-03 | 2 | 2 | 11 | 1 | 5 | 74 |
+| 90d | 2026-10-04 | 2 | 2 | 11 | 1 | 7 | 145 |
+| last180d | 2026-07-06 | 2 | 2 | 11 | 1 | 11 | 214 |
+| 360d | 2026-01-07 | 5 | 5 | 14 | 5 | 18 | 816 |
+| last720d | 2025-01-12 | 11 | 10 | 14 | 35 | 26 | 998 |
 
 ## Release 资产
 
@@ -78,25 +78,6 @@ x install yubikey-manager
 | [yubikey_manager-5.9.2.tar.gz](https://github.com/Yubico/yubikey-manager/releases/download/5.9.2/yubikey_manager-5.9.2.tar.gz) | 231.7 KiB | `native/unknown` |
 | [yubikey_manager-5.9.2.tar.gz.sig](https://github.com/Yubico/yubikey-manager/releases/download/5.9.2/yubikey_manager-5.9.2.tar.gz.sig) | 310 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/yubikey-manager) 上共有 **145** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**94** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.9.2` | ✅ latest |
-| Debian 14 | `5.9.2` | ✅ latest |
-| Debian 13 | `5.6.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.8.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.2.1` | ⚠️ outdated |
-| Arch | `5.9.2` | ✅ latest |
-| Homebrew | `5.9.2` | ✅ latest |
-| Fedora rawhide | `5.9.2` | ✅ latest |
-| Nix unstable | `5.9.2` | ✅ latest |
-| Void | `5.9.2` | ✅ latest |
-| Alpine edge | `5.8.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `5.9.2` | ✅ latest |
-
 ## 改进这些数据
 
 yubikey-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `yubikey-manager` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +87,4 @@ yubikey-manager 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T08:05:52Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:29:09Z._
